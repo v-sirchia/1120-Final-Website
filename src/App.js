@@ -1,28 +1,20 @@
+import React from "react";
 import "./styles.css";
+import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
+import Main from "./pages/Main";
+import Schedule from "./pages/Schedule";
+import Interest from "./pages/Interest";
+// import Foo from "./Foo";
 
 export default function App() {
   return (
-    <html>
-      <head>
-        <div>
-          {" "}
-          className="App"
-          <title>Molloy Club Volleyball</title>
-        </div>
-      </head>
-      <body>
-        <h1>Location: Quealy Gym at Molloy University</h1>
-        <p>
-          Are you interested in playing some volleyball? Come join us in our new
-          volleyball club! We play at scrimmages and tournaments against other
-          colleges across Long Island, and it is a great opportunity to learn
-          skills and stay active!
-        </p>
-        <h2>
-          Practice on Sundays from 6:30-8:00 PM and Open Gym from 8:00-10:00 PM
-        </h2>
-        <img src="../images/Volleyball.webp" alt="Volleyball" />
-      </body>
-    </html>
+    <BrowserRouter>
+      <Routes>
+        <Route exact path="/" element={<Main />}></Route>
+        <Route exact path="/about" element={<Main />}></Route>
+        <Route exact path="/schedule" element={<Schedule />}></Route>
+        <Route exact path="/interest" element={<Interest />}></Route>
+      </Routes>
+    </BrowserRouter>
   );
 }

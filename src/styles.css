@@ -2,3 +2,20 @@
   font-family: sans-serif;
   text-align: center;
 }
+h1 {
+  font-family: Arial, sans-serif;
+  font-size: 220%; /* Equivalent: 2.2em */
+  color: #cc2200;
+  border-bottom: thick dotted #878717;
+}
+ul {
+  border-radius: 10px;
+  border: 2px solid #726e72;
+}
+#interestformpart {
+  background-image: url(https://wallpapers.com/images/hd/preppy-volleyball-pattern-h48cmed4njyhx0gc.jpg);
+}
+#introinintrestform {
+  border: 2px solid #726e72;
+  background-color: #ffffff;
+}
